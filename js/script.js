@@ -136,10 +136,7 @@ const intersectionObserver = new IntersectionObserver(function(entries){ //変�
    entries.forEach(function(entry){  //IntersectionObserverに引数として指定したentriesから一つずつ取り出す
       if(entry.isIntersecting) {  //"entryが表示領域に入ったら"という意味
          entry.target.classList.add("is-in-view"); //entry.targetで操作できる様になる。表示領域に入った要素に対して、クラスを追加する
-      } else {
-         entry.target.classList.remove("is-in-view") //でたらクラスを外す。ただし、一度領域に入ったらそのままでいいならこの記述はいらない
       }
-
    })
 
 })
